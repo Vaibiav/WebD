@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pincode Info</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="dark">
+
+<header class="header">
+  <div class="left">
+    <h1>Pincode Info</h1>
+    <div class="themes">
+      <span title="Dark"></span>
+      <span title="Blue"></span>
+      <span title="Green"></span>
+      <span title="Orange"></span>
+    </div>
+  </div>
+
+  <nav>
+    <button data-view="home">Home</button>
+    <button data-view="area">Search by Area</button>
+    <button data-view="pincode">Search by Pincode</button>
+    <button data-view="states">List of States</button>
+    <button data-view="office">Search by Office</button>
+    <button data-view="info">Must Know</button>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="view active">
+  <div class="container">
+    <h2>Indian Pincode Information</h2>
+
+    <p>
+      Fast and accurate lookup of Indian postal information using official
+      India Post data. This platform helps users find correct PIN codes,
+      post office details, and regional postal information with ease.
+    </p>
+
+    <p>
+      With thousands of post offices spread across India, finding the correct
+      PIN code can sometimes be confusing. This website simplifies that
+      process by allowing you to search using multiple methods such as
+      area name, district, state, post office name, or direct PIN code lookup.
+    </p>
+
+    <p>
+      Our database includes detailed information such as circle name, region,
+      division, delivery status, office type, and geographic coordinates.
+      This makes it useful not only for individuals, but also for businesses,
+      logistics providers, researchers, and developers.
+    </p>
+
+    <p>
+      Whether you are filling out official forms, sending packages, verifying
+      addresses, or simply learning about India’s postal system, this tool
+      provides quick and reliable access to essential postal information.
+    </p>
+
+    <p>
+      Please note that while we strive to keep all information accurate and
+      up to date, users are advised to verify important details independently,
+      especially for official or legal purposes.
+    </p>
+  </div>
+</section>
+
+
+<section id="area" class="view">
+  <div class="container">
+    <h2>Search by Area</h2>
+    <h4>Please select the required location:</h4>
+    <div class="search-row">
+      <select id="stateSelect"><option>State</option></select>
+      <select id="districtSelect"><option>District</option></select>
+      <select id="officeSelect"><option>Post Office</option></select>
+    </div>
+    <div id="areaResult" class="result"></div>
+  </div>
+</section>
+
+<section id="pincode" class="view">
+  <div class="container">
+    <h2>Search by Pincode</h2>
+    <h4>Please enter a pin code to serach:</h4>
+    <input id="pinInput" placeholder="Enter 6-digit pincode" />
+    <div id="pinResult" class="result"></div>
+  </div>
+</section>
+
+<section id="states" class="view">
+  <div class="container">
+    <h2>States in India</h2>
+    <div id="stateList" class="states-grid"></div>
+  </div>
+</section>
+
+<section id="office" class="view">
+  <div class="container">
+    <h2>Search by Post Office</h2>
+    <h4>Please enter the post office name you want:</h4>
+    <input id="officeInput" placeholder="Enter post office name" />
+    <div id="officeResult" class="result"></div>
+  </div>
+</section>
+
+<section id="info" class="view">
+  <div class="container">
+    <h2>Must Know About PIN Codes</h2>
+
+    <p>
+      <strong>PIN Code</strong> stands for <strong>Postal Index Number</strong>.
+      It is a 6-digit numerical code used by India Post to identify post offices
+      and ensure fast and accurate delivery of mail and parcels.
+    </p>
+
+    <p>
+      PIN codes play a crucial role in postal services, courier deliveries,
+      banking, government services, and address verification across India.
+    </p>
+
+    <h3>Structure of a PIN Code</h3>
+    <ul class="info-list">
+      <li><strong>1st digit</strong> – Postal zone</li>
+      <li><strong>1st–2nd digits</strong> – State or region</li>
+      <li><strong>1st–3rd digits</strong> – Sorting district</li>
+      <li><strong>Last 3 digits</strong> – Individual post office</li>
+    </ul>
+
+    <p>
+      India has <strong>9 postal zones</strong>, including the Army Postal Service.
+    </p>
+
+    <h3>How to Find Your Area PIN Code</h3>
+    <ul class="info-list">
+      <li>Search by area or locality name</li>
+      <li>Search directly using a known PIN code</li>
+      <li>Browse by State → District → Post Office</li>
+      <li>Refer official India Post records</li>
+    </ul>
+
+    <h3>PIN Code Ranges by State in India</h3>
+
+    <ul class="info-list">
+      <li><strong>11</strong> – Delhi</li>
+      <li><strong>12–13</strong> – Haryana</li>
+      <li><strong>14–16</strong> – Punjab</li>
+      <li><strong>17</strong> – Himachal Pradesh</li>
+      <li><strong>18–19</strong> – Jammu & Kashmir</li>
+      <li><strong>20–28</strong> – Uttar Pradesh</li>
+      <li><strong>30–34</strong> – Rajasthan</li>
+      <li><strong>36–39</strong> – Gujarat</li>
+      <li><strong>40–44</strong> – Maharashtra</li>
+      <li><strong>45–48</strong> – Madhya Pradesh</li>
+      <li><strong>49</strong> – Chhattisgarh</li>
+      <li><strong>50–53</strong> – Andhra Pradesh & Telangana</li>
+      <li><strong>56–59</strong> – Karnataka</li>
+      <li><strong>60–64</strong> – Tamil Nadu</li>
+      <li><strong>67–69</strong> – Kerala</li>
+      <li><strong>682</strong> – Lakshadweep</li>
+      <li><strong>70–74</strong> – West Bengal</li>
+      <li><strong>744</strong> – Andaman & Nicobar Islands</li>
+      <li><strong>75–77</strong> – Odisha</li>
+      <li><strong>78</strong> – Assam</li>
+      <li><strong>79</strong> – Arunachal Pradesh</li>
+      <li><strong>79</strong> – Manipur</li>
+      <li><strong>79</strong> – Meghalaya</li>
+      <li><strong>79</strong> – Mizoram</li>
+      <li><strong>79</strong> – Nagaland</li>
+      <li><strong>79</strong> – Tripura</li>
+      <li><strong>80–85</strong> – Bihar</li>
+      <li><strong>80–83, 92</strong> – Jharkhand</li>
+    </ul>
+
+  </div>
+</section>
+</main>
+
+
+<footer>
+<p>All information available on this website is sourced from India Post. We strive to keep the data accurate and up to date based on</p>
+<p> the latest information provided by India Post. However, the information may contain technical or human errors. Users are advised to</p>
+<p> verify details independently before relying on the information. pincodeInfofinder.com is not responsible for any loss, damage, or problems</p>
+<p> arising from the use of information provided on this website.</p>
+</footer>
+
+<div class="cursor"></div>
+<script src="script.js"></script>
+</body>
+</html>

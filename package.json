@@ -1,0 +1,11 @@
+{
+  "name": "pincode-website",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "convert": "node tools/csv_to_json.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0"
+  }
+}
